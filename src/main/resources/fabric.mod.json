@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "menufpsunlocker",
+  "version": "${version}",
+  "name": "Menu Fps Unlocker",
+  "description": "Unlocks the menu FPS.",
+  "authors": [
+    {
+      "name": "realdealness",
+      "contact": {
+        "homepage": "https://github.com/realdealness"
+      }
+    }
+  ],
+  "contact": {
+    "homepage": "https://github.com/realdealness/MenuFpsUnlocker",
+    "sources": "https://github.com/realdealness/MenuFpsUnlocker",
+    "issues": "https://github.com/realdealness/MenuFpsUnlocker/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/menufpsunlocker/icon.png",
+  "environment": "client",
+  "custom": {
+    "speedrunapi": {
+      "config": "me.realdealness.menufpsunlocker.MenuFpsUnlockerConfig"
+    }
+  },
+  "mixins": [
+    "menufpsunlocker.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "1.16.1",
+    "speedrunapi": "*"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "menufpsunlocker": "Menu Fps Unlocker",
+  "speedrunapi.config.menufpsunlocker": "Menu Fps Unlocker",
+  "speedrunapi.config.menufpsunlocker.title": "Menu Fps Unlocker",
+  "speedrunapi.config.menufpsunlocker.option.useCustomFps": "Use Custom FPS Limit",
+  "speedrunapi.config.menufpsunlocker.option.useCustomFps.description": "By default Menu Fps Unlocker will set the menu FPS limit to whatever is set in the video settings.",
+  "speedrunapi.config.menufpsunlocker.option.customFpsLimit": "Custom FPS Limit"
+}
